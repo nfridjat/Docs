@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Plateforme de Partage</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Bienvenue sur la plateforme de partage</h1>
+        <p>Consultez les documents importants ci-dessous.</p>
+    </header>
+    <nav>
+        <button onclick="showDocument('doc1')">Document 1</button>
+        <button onclick="showDocument('doc2')">Document 2</button>
+        <button onclick="showDashboard()">Tableau de bord</button>
+    </nav>
+    <main>
+        <section id="doc1" class="document-section">
+            <iframe src="assets/document1.pdf" width="100%" height="600px"></iframe>
+            <button onclick="markAsRead('doc1')">Marquer comme consulté</button>
+            <p id="status-doc1">❌ Non consulté</p>
+        </section>
+        <section id="doc2" class="document-section">
+            <iframe src="assets/document2.html" width="100%" height="600px"></iframe>
+            <button onclick="markAsRead('doc2')">Marquer comme consulté</button>
+            <p id="status-doc2">❌ Non consulté</p>
+        </section>
+        <section id="dashboard" class="document-section">
+            <h2>Tableau de bord gestionnaire</h2>
+            <table>
+                <tr><th>Document</th><th>Statut</th></tr>
+                <tr><td>Document 1</td><td id="dashboard-doc1">❌ Non consulté</td></tr>
+                <tr><td>Document 2</td><td id="dashboard-doc2">❌ Non consulté</td></tr>
+            </table>
+        </section>
+    </main>
+</body>
+</html>
